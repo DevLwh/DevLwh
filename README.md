@@ -21,7 +21,7 @@ Welcome to my page!
 ## 🏢 Current
 |근무처|직급|담당업무|시작일|비고|
 |---|------|----|----|----|
-|(주)엠티에스컴퍼니|사원|AI 기반 헬스케어 솔루션 개발|2025.03|병역특례| <a href="http://gsclab.kr"><img src="https://img.shields.io/badge/GSCLab-556472?style=flat-square&logo=NintendoGameCube&logoColor=white"/></a>
+|(주)엠티에스컴퍼니|프로|AI 기반 헬스케어 솔루션 개발|2025.03|병역특례| <a href="http://gsclab.kr"><img src="https://img.shields.io/badge/GSCLab-556472?style=flat-square&logo=NintendoGameCube&logoColor=white"/></a>
 
 ## 📝 Work experience
 |근무처|직급|담당업무|시작일|종료일| 
@@ -50,7 +50,8 @@ Welcome to my page!
 ## 🎨 Exhibition Experience
 |경험|역할|시작일|종료일|위치|비고|
 |---|---|------|----|---|---|
-|Korea Metaverse Festival 2023|실시간 얼굴 추적 기술 개발|2023.10|2023.10|서울 COEX 전시장 D홀|<a href="https://www.aitimes.com/news/articleView.html?idxno=154420"><img src="https://img.shields.io/badge/Link-556472?style=flat-square&logo=Linkfire&logoColor=white"/></a>|
+|Asia Society of Digital Pathology 2026|Mitosis 제품 데모 시연 및 기술 설명|2026.10|2026.11|📍 Academia, Singapore General Hospital(SGH)|<a href="https://www.asdp2026.org/"><img src="https://img.shields.io/badge/Link-556472?style=flat-square&logo=Linkfire&logoColor=white"/></a>|
+|Korea Metaverse Festival 2023|실시간 얼굴 추적 기술 데모 시연 및 기술 설명|2023.10|2023.10|서울 COEX 전시장 D홀|<a href="https://www.aitimes.com/news/articleView.html?idxno=154420"><img src="https://img.shields.io/badge/Link-556472?style=flat-square&logo=Linkfire&logoColor=white"/></a>|
 
 ## ✈️ Abroad Experience
 |경험|시작일|종료일|비고|
