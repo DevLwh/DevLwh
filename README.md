@@ -50,7 +50,7 @@ Welcome to my page!
 ## 🎨 Exhibition Experience
 |경험|역할|시작일|종료일|위치|비고|
 |---|---|------|----|---|---|
-|Asia Society of Digital Pathology 2026|Mitosis 제품 데모 시연 및 기술 설명|2026.10|2026.11|📍 Academia, Singapore General Hospital(SGH)|<a href="https://www.asdp2026.org/"><img src="https://img.shields.io/badge/Link-556472?style=flat-square&logo=Linkfire&logoColor=white"/></a>|
+|Asia Society of Digital Pathology 2026|HRD 연구 모델 데모 시연 및 기술 설명|2026.10|2026.11|📍 Academia, Singapore General Hospital(SGH)|<a href="https://www.asdp2026.org/"><img src="https://img.shields.io/badge/Link-556472?style=flat-square&logo=Linkfire&logoColor=white"/></a>|
 |Korea Metaverse Festival 2023|실시간 얼굴 추적 기술 데모 시연 및 기술 설명|2023.10|2023.10|서울 COEX 전시장 D홀|<a href="https://www.aitimes.com/news/articleView.html?idxno=154420"><img src="https://img.shields.io/badge/Link-556472?style=flat-square&logo=Linkfire&logoColor=white"/></a>|
 
 ## ✈️ Abroad Experience
